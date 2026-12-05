@@ -8,7 +8,7 @@ return new Migration(function (DB $db) {
         'email' => 'text not null unique',
         'password_hash' => 'text not null',
         'role' => 'int not null default 0',
-        'name' => 'string not null',
+        'name' => 'text not null',
         'verified' => 'int not null default 0',
     ]);
 });
